@@ -1,4 +1,4 @@
-(WIP)
+## (WIP)
 
 This is an initial task for Palianytsia IT students to learn how to use git and GitHub! 
 
