@@ -26,7 +26,7 @@ Similar to [Pippo Pluto](https://palianytsia-it.herokuapp.com/students/pippo_plu
   <img width="902" alt="image" src="https://user-images.githubusercontent.com/4716985/173205862-d3a477be-43b1-4681-bd16-3735506b367d.png">
 * Add your changes using `git add -A` command.
 * Commit your changes using `git commit -m {commit-description}`.
-* Push your branch using `git push origin {your-branch-name}`.
+* Push your branch using `git push -u origin {your-branch-name}`.
 * Probably, if it is your first time, git will ask you for GitHub credentials. You will need to create a GitHub token - more details can be found [here](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token):
     * Go to your GitHub Settings
       
