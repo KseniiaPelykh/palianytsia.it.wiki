@@ -1,6 +1,6 @@
 This is an initial task for Palianytsia IT students to learn how to use git and GitHub! 
 
-Similar to [Pippo Pluto](https://palianytsia-it.herokuapp.com/students/pippo_pluto), you need to add yourself to the students list with a brief intro and a picture (can be any picture 😄 ) 
+Similar to [other students](https://palianytsia-it.herokuapp.com), you need to add yourself to the students list with a brief intro and a picture (can be any picture 😄 ) 
 
 * [Create a GitHub account](https://github.com/signup) if you don't have one. 
 * Fork [palianytsia.it](https://github.com/KseniiaPelykh/palianytsia.it) repo.
@@ -12,18 +12,13 @@ Similar to [Pippo Pluto](https://palianytsia-it.herokuapp.com/students/pippo_plu
   
   <img width="1574" alt="Screenshot 2022-06-11 at 22 05 28" src="https://user-images.githubusercontent.com/4716985/173204879-ecb3baa7-12b9-4d9a-9fea-690866e59b89.png">
 * Create a branch using `git checkout -b {your-branch-name}` command.
-* Add your picture to the `public/assets/img/students` folder.
+* Add your picture to the `client/src/images` folder.
   
   <img width="466" alt="Screenshot 2022-06-11 at 21 15 15" src="https://user-images.githubusercontent.com/4716985/173205771-37442fba-5b0f-49ba-94d0-600e9c8c195f.png">
-* Create you own page in the `/views/students` folder, name it `{your-unique-name}.mustache`, describing yourself and putting you picture, see [this page](https://github.com/KseniiaPelykh/palianytsia.it/blob/main/views/students/pippo-pluto.mustache) as an example.
+* Create a json file in the `server/data` folder. Name it `{your-unique-name}.json`. Your json file should have "name", "description" and "photo" fields.  Use this [json file](https://github.com/KseniiaPelykh/palianytsia.it/blob/main/server/data/MaksAnton.json) structure as an example. Put your name, description and the name of your picture from the step 2 adding `images/` at the beginning.
   
   <img width="476" alt="Screenshot 2022-06-11 at 21 08 39" src="https://user-images.githubusercontent.com/4716985/173205787-99d25860-d363-4ecd-a4bc-884b90118466.png">
-* Map a url to your page with the view you created in the `routes/students.js` folder.
-  
-  <img width="659" alt="image" src="https://user-images.githubusercontent.com/4716985/173205844-a48c4f5b-7c5d-4680-aa7f-9f66f90bf86b.png">
-* Add yourself to the list of students in the `views/students/list.mustache` using as a `href` url you specified previously.
-  
-  <img width="902" alt="image" src="https://user-images.githubusercontent.com/4716985/173205862-d3a477be-43b1-4681-bd16-3735506b367d.png">
+
 * Add your changes using `git add -A` command.
 * Commit your changes using `git commit -m {commit-description}`.
 * Push your branch using `git push -u origin {your-branch-name}`.
@@ -49,4 +44,4 @@ Similar to [Pippo Pluto](https://palianytsia-it.herokuapp.com/students/pippo_plu
   <img width="1187" alt="Screenshot 2022-06-11 at 21 45 54" src="https://user-images.githubusercontent.com/4716985/173205592-26266c18-3090-4419-aa61-d5ba5236368e.png">
 
 
-When your pull request is approved and merged, you will see yourself in the [students list](https://palianytsia-it.herokuapp.com/students) 
+When your pull request is approved and merged, you will see yourself in the [students list](https://palianytsia-it.herokuapp.com) 
