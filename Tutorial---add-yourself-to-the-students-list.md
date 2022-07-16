@@ -1,28 +1,31 @@
 This is an initial task for Palianytsia IT students to learn how to use git and GitHub! 
 
-Similar to [other students](https://palianytsia-it.herokuapp.com), you need to add yourself to the students list with a brief intro and a picture (can be any picture 😄 ) 
+Similar to [other students](https://palianytsia-it.herokuapp.com), you need to add yourself to the students list with a brief intro and a picture (can be any picture 😄) 
 
-* [Create a GitHub account](https://github.com/signup) if you don't have one. 
-* Fork [palianytsia.it](https://github.com/KseniiaPelykh/palianytsia.it) repo.
+1.  [Create a GitHub account](https://github.com/signup) if you don't have one. 
+2.  Fork [palianytsia.it](https://github.com/KseniiaPelykh/palianytsia.it) repo.
   
   ![image](https://user-images.githubusercontent.com/4716985/173204743-0954883c-df5b-4de6-9ae1-45fe52e62158.png)
   <img width="1619" alt="Screenshot 2022-06-11 at 21 01 16" src="https://user-images.githubusercontent.com/4716985/173204753-51939b6c-0aed-4481-97bd-9cbad2c96784.png">
-* [Install Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).
-* Clone your forked repo locally to your computer using `git clone {your-repo-url}` command in your terminal. Your repo url can be found here:
+3. [Install Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git). 
+
+4. Clone your forked repo locally to your computer using `git clone {your-repo-url}` command in your terminal. Your repo url can be found here:
   
   <img width="1574" alt="Screenshot 2022-06-11 at 22 05 28" src="https://user-images.githubusercontent.com/4716985/173204879-ecb3baa7-12b9-4d9a-9fea-690866e59b89.png">
-* Create a branch using `git checkout -b {your-branch-name}` command.
-* Add your picture to the `client/src/images` folder.
-  
-  <img width="466" alt="Screenshot 2022-06-11 at 21 15 15" src="https://user-images.githubusercontent.com/4716985/173205771-37442fba-5b0f-49ba-94d0-600e9c8c195f.png">
-* Create a json file in the `server/data` folder. Name it `{your-unique-name}.json`. Your json file should have "name", "description" and "photo" fields.  Use this [json file](https://github.com/KseniiaPelykh/palianytsia.it/blob/main/server/data/MaksAnton.json) structure as an example. Put your name, description and the name of your picture from the step 2 adding `images/` at the beginning.
-  
-  <img width="476" alt="Screenshot 2022-06-11 at 21 08 39" src="https://user-images.githubusercontent.com/4716985/173205787-99d25860-d363-4ecd-a4bc-884b90118466.png">
 
-* Add your changes using `git add -A` command.
-* Commit your changes using `git commit -m {commit-description}`.
-* Push your branch using `git push -u origin {your-branch-name}`.
-* Probably, if it is your first time, git will ask you for GitHub credentials. You will need to create a GitHub token - more details can be found [here](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token):
+5. Create a branch using `git checkout -b {your-branch-name}` command.
+6. Add your picture to the `client/src/images` folder.
+  
+<img width="410" alt="image" src="https://user-images.githubusercontent.com/4716985/179349169-112277d4-8e02-4bcd-bb7f-cb3229a3b2a1.png">
+
+7. Create a json file in the `server/data` folder. Name it `{your-unique-name}.json`. Your json file should have "name", "description" and "photo" fields.  Use this [json file](https://github.com/KseniiaPelykh/palianytsia.it/blob/main/server/data/MaksAnton.json) structure as an example. Put your name, description and the name of your picture from the step 6 adding `images/` at the beginning.
+  
+<img width="413" alt="image" src="https://user-images.githubusercontent.com/4716985/179349219-c8e816bb-f711-4995-8220-3455d3b5c452.png">
+
+8. Add your changes using `git add -A` command.
+9. Commit your changes using `git commit -m {commit-description}`.
+10. Push your branch using `git push -u origin {your-branch-name}`.
+11. Probably, if it is your first time, git will ask you for GitHub credentials. You will need to create a GitHub token - more details can be found [here](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token):
     * Go to your GitHub Settings
       
       <img width="279" alt="Screenshot 2022-06-11 at 21 37 37" src="https://user-images.githubusercontent.com/4716985/173205514-8fbf4bc0-5fbd-4c4c-8254-b7193dd3415e.png">
@@ -35,11 +38,11 @@ Similar to [other students](https://palianytsia-it.herokuapp.com), you need to a
     * Select repo permissions and add a brief note for describing access token
       
     <img width="816" alt="Screenshot 2022-06-11 at 21 39 01" src="https://user-images.githubusercontent.com/4716985/173206257-bc9a23ef-7544-4cbd-a7a4-7edfe12483d0.png">
-* Use your GitHub username and token to authorise push.  
-* Go your repo and create a pull request from your fork. 
+12. Use your GitHub username and token to authorise push.  
+13. Go your repo and create a pull request from your fork. 
   
   <img width="1208" alt="Screenshot 2022-06-11 at 21 45 19" src="https://user-images.githubusercontent.com/4716985/173205573-93b07e54-cb1c-40ff-8fb4-22e0b74b7e51.png">
-* Congrats! Your pull request should be there next to similar to [this pull request](https://github.com/KseniiaPelykh/palianytsia.it/pull/1).  😀 
+14. Congrats! Your pull request should be there next to similar to [this pull request](https://github.com/KseniiaPelykh/palianytsia.it/pull/1).  😀 
   
   <img width="1187" alt="Screenshot 2022-06-11 at 21 45 54" src="https://user-images.githubusercontent.com/4716985/173205592-26266c18-3090-4419-aa61-d5ba5236368e.png">
 
