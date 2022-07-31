@@ -1,4 +1,6 @@
-Initial structure for all exercises: 
+Log in to [code.cs50.io](https://code.cs50.io/) and create a new file
+
+**Initial structure for all exercises: **
 
 `#include <cs50.h>`
 `#include <stdio.h>`
@@ -6,6 +8,10 @@ Initial structure for all exercises:
 `int main(void) `
 `{ `
 `}`
+
+**Commands:**
+`make <name_of_your_file>` for compiling your solution
+`.\<name_of_your_file> for running your solution
 
 1. Print "Hello World".
 2. Ask user to write a number from 1 to 10, output this number multiplied by 3. 
