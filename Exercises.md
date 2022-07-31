@@ -1,6 +1,6 @@
 Log in to [code.cs50.io](https://code.cs50.io/) and create a new file
 
-**Initial structure for all exercises: **
+**Initial structure for all exercises:**
 
 `#include <cs50.h>`
 `#include <stdio.h>`
